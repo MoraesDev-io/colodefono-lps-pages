@@ -1,1 +1,0 @@
-import{n as e,r as t,t as n}from"./jsx-runtime-C_KILZCR.js";import{n as r}from"./App-XJmaLGdr.js";var i=t(),a=e(),o=n();(0,a.createRoot)(document.getElementById(`root`)).render((0,o.jsx)(i.StrictMode,{children:(0,o.jsx)(r,{})}));
